@@ -14,8 +14,11 @@ class MainApplication : Application(), ReactApplication {
       context = applicationContext,
       packageList =
         PackageList(this).packages.apply {
-          // Packages that cannot be autolinked yet can be added manually here, for example:
-          // add(MyReactNativePackage())
+          // PackageList(this).packages is auto-generated from autolinked npm libraries.
+          // Our in-app TurboModules (AppInfo, Cart) are NOT an npm library, so we add them
+          // manually here. Do NOT replace the autolinked list — RN core ships some required
+          // packages through the same mechanism and removing them breaks built-in components.
+          add(AppPackage())
         },
     )
   }
