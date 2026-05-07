@@ -10,18 +10,30 @@
 		0C80B921A6F3F58F76C31292 /* libPods-BrownfieldPOC.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-BrownfieldPOC.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		34AF72AD1B19C1F8FA36B919 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		5BA66AEC452A3DBA6E358550 /* CartModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650D83AC9D10DEA2CA4CA350 /* CartModule.swift */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8872C65BB8DADD76355FA407 /* AppInfoModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C7756802B5081C05A2CAB1A /* AppInfoModule.swift */; };
+		896DD7B5F17D524440AB4F43 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F7C887595006CC408B63171 /* HomeViewController.swift */; };
+		9C707C380B1FEF0E1DFA6947 /* AppInfoModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 1C94F99C0394586525C30185 /* AppInfoModule.m */; };
+		DE393F28AC89D6023B5CE827 /* ProductDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B29C49EC3DEB90A0A715AA3 /* ProductDetailViewController.swift */; };
+		E5D2D1D971BDC2B572E03068 /* CartModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 29CF721FDD76717DA6EF5C85 /* CartModule.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0F7C887595006CC408B63171 /* HomeViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HomeViewController.swift; path = BrownfieldPOC/HomeViewController.swift; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* BrownfieldPOC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BrownfieldPOC.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = BrownfieldPOC/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = BrownfieldPOC/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = BrownfieldPOC/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		1C94F99C0394586525C30185 /* AppInfoModule.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AppInfoModule.m; path = BrownfieldPOC/AppInfoModule.m; sourceTree = "<group>"; };
+		29CF721FDD76717DA6EF5C85 /* CartModule.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CartModule.m; path = BrownfieldPOC/CartModule.m; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-BrownfieldPOC.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BrownfieldPOC.debug.xcconfig"; path = "Target Support Files/Pods-BrownfieldPOC/Pods-BrownfieldPOC.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-BrownfieldPOC.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BrownfieldPOC.release.xcconfig"; path = "Target Support Files/Pods-BrownfieldPOC/Pods-BrownfieldPOC.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-BrownfieldPOC.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-BrownfieldPOC.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		650D83AC9D10DEA2CA4CA350 /* CartModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CartModule.swift; path = BrownfieldPOC/CartModule.swift; sourceTree = "<group>"; };
+		6B29C49EC3DEB90A0A715AA3 /* ProductDetailViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProductDetailViewController.swift; path = BrownfieldPOC/ProductDetailViewController.swift; sourceTree = "<group>"; };
+		6C7756802B5081C05A2CAB1A /* AppInfoModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppInfoModule.swift; path = BrownfieldPOC/AppInfoModule.swift; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = BrownfieldPOC/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = BrownfieldPOC/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
@@ -47,6 +59,12 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				0F7C887595006CC408B63171 /* HomeViewController.swift */,
+				6B29C49EC3DEB90A0A715AA3 /* ProductDetailViewController.swift */,
+				6C7756802B5081C05A2CAB1A /* AppInfoModule.swift */,
+				1C94F99C0394586525C30185 /* AppInfoModule.m */,
+				650D83AC9D10DEA2CA4CA350 /* CartModule.swift */,
+				29CF721FDD76717DA6EF5C85 /* CartModule.m */,
 			);
 			name = BrownfieldPOC;
 			sourceTree = "<group>";
@@ -247,6 +265,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
+				896DD7B5F17D524440AB4F43 /* HomeViewController.swift in Sources */,
+				DE393F28AC89D6023B5CE827 /* ProductDetailViewController.swift in Sources */,
+				8872C65BB8DADD76355FA407 /* AppInfoModule.swift in Sources */,
+				9C707C380B1FEF0E1DFA6947 /* AppInfoModule.m in Sources */,
+				5BA66AEC452A3DBA6E358550 /* CartModule.swift in Sources */,
+				E5D2D1D971BDC2B572E03068 /* CartModule.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
