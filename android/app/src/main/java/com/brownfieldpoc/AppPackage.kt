@@ -22,6 +22,7 @@ class AppPackage : BaseReactPackage() {
     when (name) {
       AppInfoModule.NAME -> AppInfoModule(reactContext)
       CartModule.NAME -> CartModule(reactContext)
+      NavModule.NAME -> NavModule(reactContext)
       // Returning null for unknown names is the documented signal: "this package doesn't own that module".
       // The runtime keeps asking other packages until someone owns it.
       else -> null
@@ -40,6 +41,14 @@ class AppPackage : BaseReactPackage() {
       CartModule.NAME to ReactModuleInfo(
         CartModule.NAME,
         CartModule::class.java.name,
+        false,
+        false,
+        false,
+        true,
+      ),
+      NavModule.NAME to ReactModuleInfo(
+        NavModule.NAME,
+        NavModule::class.java.name,
         false,
         false,
         false,

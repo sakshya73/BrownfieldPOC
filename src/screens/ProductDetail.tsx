@@ -7,6 +7,7 @@ import {
 } from 'react-native';
 import AppInfo from '../native/AppInfo';
 import Cart from '../native/Cart';
+import Nav from '../native/Nav';
 
 // Props shape MUST match the Bundle (Android) / NSDictionary (iOS) keys passed by native.
 // Native calls startReactApplication(..., bundleWith {productId, userToken}) — those keys
@@ -62,10 +63,21 @@ export default function ProductDetail({ productId, userToken }: Props) {
         <Text style={styles.buttonText}>Add to Cart (calls native)</Text>
       </Pressable>
 
-      {/* Intentionally no JS-driven "Go Back" button. In brownfield the *native* host owns
-          navigation: Android system back / iOS nav-bar back. Mixing JS-driven nav with the
-          native back stack is where most brownfield bugs come from. */}
-      <Text style={styles.hint}>Use device Back (Android) or nav bar back arrow (iOS).</Text>
+      {/* Nav.dismiss is the brownfield way to navigate from JS:
+          we ASK native (via a TurboModule) to pop the screen, instead of trying to
+          manipulate navigation from the JS side. Native then calls Activity.finish() (Android)
+          or popViewController (iOS). This keeps the native nav stack as the single source
+          of truth. */}
+      <Pressable
+        style={({ pressed }) => [styles.button, styles.secondary, pressed && styles.buttonPressed]}
+        onPress={() => Nav.dismiss()}>
+        <Text style={styles.buttonText}>Continue Shopping (asks native to pop)</Text>
+      </Pressable>
+
+      <Text style={styles.hint}>
+        Device Back (Android) and nav-bar back (iOS) also work — same outcome,
+        different invocation path.
+      </Text>
     </View>
   );
 }
@@ -96,6 +108,7 @@ const styles = StyleSheet.create({
     marginTop: 20,
   },
   buttonPressed: { opacity: 0.7 },
+  secondary: { backgroundColor: '#666', marginTop: 10 },
   buttonText: { color: '#FFF', fontSize: 16, fontWeight: '600' },
   hint: { fontSize: 12, color: '#888', marginTop: 16, textAlign: 'center' },
 });

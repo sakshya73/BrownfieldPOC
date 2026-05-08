@@ -5,11 +5,6 @@ both Android (Kotlin) and iOS (Swift), built on **React Native 0.85.3 with
 the New Architecture enabled** — Bridgeless mode, Fabric, and TurboModules
 end-to-end.
 
-This is an interview prep project. The native code, JS code, and this README
-are all written to be defensible in front of an interviewer who asks
-"explain your choices." Comments in source files lean toward **why**, not
-**what** — read them alongside this document.
-
 The POC demonstrates seven brownfield mechanics:
 
 1. **Hosting an RN screen inside a native view hierarchy** (`ReactRootView`
@@ -31,6 +26,16 @@ The POC demonstrates seven brownfield mechanics:
 7. **Hardware back-button forwarding** — Android-specific, via
    `DefaultHardwareBackBtnHandler`. JS gets first chance; falls through to
    the host Activity if no JS listener consumes the press.
+
+Plus one bonus mechanic the POC demonstrates that's actually a *consequence*
+of mechanic 4, but worth calling out separately:
+
+8. **RN-requested navigation through a native module** — the "Continue
+   Shopping" button on the RN screen calls `Nav.dismiss()`, a third
+   TurboModule. The native side does the actual `Activity.finish()` /
+   `popViewController` so the native nav stack stays the single source of
+   truth. JS NEVER touches navigation directly. This is the brownfield
+   answer to "how do I navigate from JS?" — you don't, you ASK native to.
 
 ---
 
@@ -205,6 +210,15 @@ Logcat, then posts a `Toast` to the main looper via
 `currentActivity?.runOnUiThread { … }` because `currentActivity` is
 nullable mid-rotation.
 
+**`android/app/src/main/java/com/brownfieldpoc/NavModule.kt`**
+Third TurboModule. `dismiss()` calls `currentActivity?.finish()` on the UI
+thread. The Activity reference comes from `reactApplicationContext.currentActivity`,
+which `ReactHost` keeps current via the `onHostResume(activity, …)` forwarding
+we wired in `ProductDetailActivity`. This is the "RN asks, native does"
+pattern for navigation: JS never manipulates the back-stack itself; it
+calls `Nav.dismiss()` and the native side decides what "dismiss" means in
+its current navigation context.
+
 **`android/app/src/main/java/com/brownfieldpoc/AppPackage.kt`**
 A `BaseReactPackage` (modern replacement for the deprecated
 `TurboReactPackage`). Two responsibilities: `getModule(name, ctx)` is the
@@ -265,6 +279,14 @@ presentation must run on the main thread, and TurboModule methods can
 arrive on the JS thread. Walks up from the key window's
 `rootViewController` via `presentedViewController` chasing to find the
 topmost VC for presentation.
+
+**`ios/BrownfieldPOC/NavModule.swift` + `NavModule.m`**
+Third TurboModule. `dismiss()` walks the rootVC: if a modal is presented
+on top, dismiss the modal; otherwise if the rootVC is a
+`UINavigationController`, pop its top VC. Decoupled from
+`ProductDetailViewController` — the RN screen could be presented modally
+or pushed onto a deeper nav stack and the same module would still do the
+right thing.
 
 ### React / TypeScript
 

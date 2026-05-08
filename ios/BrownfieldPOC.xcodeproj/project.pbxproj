@@ -7,9 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		04F856D14CEC7D0A51C21355 /* NavModule.m in Sources */ = {isa = PBXBuildFile; fileRef = F63230C91AD054B2098F82F4 /* NavModule.m */; };
 		0C80B921A6F3F58F76C31292 /* libPods-BrownfieldPOC.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-BrownfieldPOC.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		34AF72AD1B19C1F8FA36B919 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		44D7E2DDAB3413D130C784F7 /* NavModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C36B7F07C00475D4F68ABA9 /* NavModule.swift */; };
 		5BA66AEC452A3DBA6E358550 /* CartModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650D83AC9D10DEA2CA4CA350 /* CartModule.swift */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
@@ -35,8 +37,10 @@
 		6B29C49EC3DEB90A0A715AA3 /* ProductDetailViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProductDetailViewController.swift; path = BrownfieldPOC/ProductDetailViewController.swift; sourceTree = "<group>"; };
 		6C7756802B5081C05A2CAB1A /* AppInfoModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppInfoModule.swift; path = BrownfieldPOC/AppInfoModule.swift; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = BrownfieldPOC/AppDelegate.swift; sourceTree = "<group>"; };
+		7C36B7F07C00475D4F68ABA9 /* NavModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NavModule.swift; path = BrownfieldPOC/NavModule.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = BrownfieldPOC/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F63230C91AD054B2098F82F4 /* NavModule.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NavModule.m; path = BrownfieldPOC/NavModule.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -65,6 +69,8 @@
 				1C94F99C0394586525C30185 /* AppInfoModule.m */,
 				650D83AC9D10DEA2CA4CA350 /* CartModule.swift */,
 				29CF721FDD76717DA6EF5C85 /* CartModule.m */,
+				7C36B7F07C00475D4F68ABA9 /* NavModule.swift */,
+				F63230C91AD054B2098F82F4 /* NavModule.m */,
 			);
 			name = BrownfieldPOC;
 			sourceTree = "<group>";
@@ -271,6 +277,8 @@
 				9C707C380B1FEF0E1DFA6947 /* AppInfoModule.m in Sources */,
 				5BA66AEC452A3DBA6E358550 /* CartModule.swift in Sources */,
 				E5D2D1D971BDC2B572E03068 /* CartModule.m in Sources */,
+				44D7E2DDAB3413D130C784F7 /* NavModule.swift in Sources */,
+				04F856D14CEC7D0A51C21355 /* NavModule.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
